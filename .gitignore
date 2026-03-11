@@ -1,0 +1,48 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Build and output files
+*.zip
+*.rar
+build/
+dist/
+output/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# World files (if included)
+world/
+world_nether/
+world_the_end/
+*.dat
+*.dat_old
+
+# Logs
+*.log
+logs/
+
+# Dependencies (if using tools)
+node_modules/
+*.jar
+
+# Local configuration
+local.properties
+config.local.json
+
+# System backups
+*.bak
+backups/
