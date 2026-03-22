@@ -1,0 +1,18 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:display_board"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:andesite_alloy"
+        },
+        {
+            "chance": 0.5,
+            "item": "create:electron_tube"
+        }
+    ]
+}

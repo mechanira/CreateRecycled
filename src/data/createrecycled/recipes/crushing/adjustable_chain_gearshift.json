@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:adjustable_chain_gearshift"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:encased_chain_drive"
+        },
+        {
+            "item": "create:electron_tube"
+        }
+    ]
+}

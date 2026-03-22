@@ -1,0 +1,19 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:andesite_funnel"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "chance": 0.5,
+            "item": "create:andesite_alloy"
+        },
+        {
+            "chance": 0.5,
+            "item": "minecraft:dried_kelp"
+        }
+    ]
+}

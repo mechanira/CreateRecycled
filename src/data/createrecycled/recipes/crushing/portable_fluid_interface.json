@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:portable_fluitem_interface"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:copper_casing"
+        },
+        {
+            "item": "create:chute"
+        }
+    ]
+}

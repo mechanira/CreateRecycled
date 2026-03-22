@@ -1,0 +1,22 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:crushing_wheel"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "count": 16,
+            "item": "create:andesite_alloy"
+        },
+        {
+            "count": 4,
+            "item": "minecraft:oak_planks"
+        },
+        {
+            "item": "minecraft:stone"
+        }
+    ]
+}

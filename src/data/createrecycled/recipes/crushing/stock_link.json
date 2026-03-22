@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:stock_link"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:transmitter"
+        },
+        {
+            "item": "create:item_vault"
+        }
+    ]
+}

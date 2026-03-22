@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:fluitem_valve"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:iron_sheet"
+        },
+        {
+            "item": "create:fluitem_pipe"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:chain_conveyor"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "count": 2,
+            "item": "create:andesite_casing"
+        },
+        {
+            "chance": 0.5,
+            "item": "create:large_cogwheel"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:blaze_burner"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "count": 4,
+            "item": "create:iron_sheet"
+        },
+        {
+            "item": "minecraft:netherrack"
+        },
+        {
+            "item": "minecraft:blaze_rod"
+        }
+    ]
+}

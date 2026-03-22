@@ -1,0 +1,22 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:packager"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "count": 4,
+            "item": "minecraft:iron_ingot"
+        },
+        {
+            "item": "create:cardboard_block"
+        },
+        {
+            "count": 2,
+            "item": "minecraft:redstone"
+        }
+    ]
+}

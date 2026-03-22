@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:item_drain"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "minecraft:iron_bars"
+        },
+        {
+            "item": "create:copper_casing"
+        }
+    ]
+}

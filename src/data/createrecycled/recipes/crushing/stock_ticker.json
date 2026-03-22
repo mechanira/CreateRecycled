@@ -1,0 +1,20 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:stock_ticker"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "minecraft:glass"
+        },
+        {
+            "item": "create:stock_link"
+        },
+        {
+            "item": "minecraft:gold_ingot"
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:large_water_wheel"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "minecraft:oak_planks",
+            "count": 16
+        },
+        {
+            "item": "create:shaft"
+        }
+    ]
+}

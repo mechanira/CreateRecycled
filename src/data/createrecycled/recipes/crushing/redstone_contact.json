@@ -1,0 +1,27 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:redstone_contact"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "chance": 0.5,
+            "item": "create:iron_sheet"
+        },
+        {
+            "count": 2,
+            "item": "minecraft:cobblestone"
+        },
+        {
+            "chance": 0.5,
+            "item": "minecraft:cobblestone"
+        },
+        {
+            "chance": 0.5,
+            "item": "minecraft:redstone"
+        }
+    ]
+}

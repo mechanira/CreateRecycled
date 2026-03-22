@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:andesite_tunnel"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:andesite_alloy"
+        },
+        {
+            "item": "minecraft:dried_kelp"
+        }
+    ]
+}

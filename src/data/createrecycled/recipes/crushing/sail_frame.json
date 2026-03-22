@@ -1,0 +1,22 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:sail_frame"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "chance": 0.5,
+            "item": "minecraft:white_wool"
+        },
+        {
+            "item": "minecraft:stick"
+        },
+        {
+            "chance": 0.5,
+            "item": "create:andesite_alloy"
+        }
+    ]
+}

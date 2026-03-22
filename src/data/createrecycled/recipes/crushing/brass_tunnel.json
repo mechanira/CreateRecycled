@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:brass_tunnel"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:brass_ingot"
+        },
+        {
+            "item": "minecraft:dried_kelp"
+        }
+    ]
+}

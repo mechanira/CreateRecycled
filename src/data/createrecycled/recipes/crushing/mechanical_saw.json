@@ -1,0 +1,21 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:mechanical_saw"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "count": 3,
+            "item": "create:iron_sheet"
+        },
+        {
+            "item": "minecraft:iron_ingot"
+        },
+        {
+            "item": "create:andesite_casing"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:track_signal"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "chance": 0.25,
+            "item": "create:railway_casing"
+        },
+        {
+            "chance": 0.25,
+            "item": "create:electron_tube"
+        }
+    ]
+}

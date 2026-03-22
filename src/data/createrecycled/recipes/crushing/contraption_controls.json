@@ -1,0 +1,20 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:contraption_controls"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "minecraft:oak_button"
+        },
+        {
+            "item": "create:andesite_casing"
+        },
+        {
+            "item": "create:electron_tube"
+        }
+    ]
+}

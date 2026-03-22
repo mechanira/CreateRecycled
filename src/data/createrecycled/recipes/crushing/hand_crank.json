@@ -1,0 +1,18 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:hand_crank"
+        }
+    ],
+    "processingTime": 150,
+    "results": [
+        {
+            "item": "minecraft:oak_planks",
+            "count": 3
+        },
+        {
+            "item": "create:andesite_alloy"
+        }
+    ]
+}

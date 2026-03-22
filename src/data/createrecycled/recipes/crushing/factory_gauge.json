@@ -1,0 +1,19 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:factory_gauge"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "chance": 0.5,
+            "item": "create:stock_link"
+        },
+        {
+            "chance": 0.5,
+            "item": "create:precision_mechanism"
+        }
+    ]
+}

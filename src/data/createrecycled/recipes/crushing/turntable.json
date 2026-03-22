@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:turntable"
+        }
+    ],
+    "processingTime": 150,
+    "results": [
+        {
+            "item": "minecraft:oak_slab"
+        },
+        {
+            "item": "create:shaft"
+        }
+    ]
+}

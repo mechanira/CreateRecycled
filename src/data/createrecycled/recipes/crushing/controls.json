@@ -1,0 +1,20 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:controls"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "minecraft:lever"
+        },
+        {
+            "item": "create:railway_casing"
+        },
+        {
+            "item": "create:precision_mechanism"
+        }
+    ]
+}

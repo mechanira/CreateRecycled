@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:item_hatch"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:andesite_alloy"
+        },
+        {
+            "item": "minecraft:iron_trapdoor"
+        }
+    ]
+}

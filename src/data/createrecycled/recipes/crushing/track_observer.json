@@ -1,0 +1,19 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:track_observer"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "chance": 0.5,
+            "item": "create:railway_casing"
+        },
+        {
+            "chance": 0.5,
+            "item": "minecraft:oak_pressure_plate"
+        }
+    ]
+}

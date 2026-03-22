@@ -1,0 +1,20 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:hose_pulley"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:copper_casing"
+        },
+        {
+            "item": "minecraft:dried_kelp_block"
+        },
+        {
+            "item": "create:copper_sheet"
+        }
+    ]
+}

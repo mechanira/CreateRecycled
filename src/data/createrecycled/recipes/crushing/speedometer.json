@@ -1,0 +1,21 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:speedometer"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:andesite_casing"
+        },
+        {
+            "count": 4,
+            "item": "minecraft:iron_ingot"
+        },
+        {
+            "item": "minecraft:redstone"
+        }
+    ]
+}

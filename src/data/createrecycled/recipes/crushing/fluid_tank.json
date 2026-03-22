@@ -1,0 +1,18 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:fluitem_tank"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "count": 2,
+            "item": "create:copper_sheet"
+        },
+        {
+            "item": "minecraft:barrel"
+        }
+    ]
+}

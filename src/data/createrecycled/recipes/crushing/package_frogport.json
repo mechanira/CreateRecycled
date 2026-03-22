@@ -1,0 +1,20 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:package_frogport"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "minecraft:slime_ball"
+        },
+        {
+            "item": "create:item_vault"
+        },
+        {
+            "item": "create:andesite_alloy"
+        }
+    ]
+}

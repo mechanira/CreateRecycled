@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:display_link"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:transmitter"
+        },
+        {
+            "item": "create:brass_casing"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:cart_assembler"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "count": 2,
+            "item": "create:andesite_alloy"
+        },
+        {
+            "item": "minecraft:redstone"
+        },
+        {
+            "count": 2,
+            "item": "minecraft:oak_log"
+        }
+    ]
+}

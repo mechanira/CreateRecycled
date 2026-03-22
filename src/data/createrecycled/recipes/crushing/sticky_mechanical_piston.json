@@ -1,0 +1,23 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:sticky_mechanical_piston"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "minecraft:oak_slab"
+        },
+        {
+            "item": "create:andesite_casing"
+        },
+        {
+            "item": "create:piston_extension_pole"
+        },
+        {
+            "item": "minecraft:slime_ball"
+        }
+    ]
+}

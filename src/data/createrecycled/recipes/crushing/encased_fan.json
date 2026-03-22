@@ -1,0 +1,20 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:encased_fan"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:andesite_casing"
+        },
+        {
+            "item": "create:propeller"
+        },
+        {
+            "item": "create:shaft"
+        }
+    ]
+}

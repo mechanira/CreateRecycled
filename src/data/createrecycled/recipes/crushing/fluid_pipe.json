@@ -1,0 +1,19 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:fluitem_pipe"
+        }
+    ],
+    "processingTime": 200,
+    "results": [
+        {
+            "chance": 0.5,
+            "item": "create:copper_sheet"
+        },
+        {
+            "chance": 0.25,
+            "item": "minecraft:copper_ingot"
+        }
+    ]
+}

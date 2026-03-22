@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:steam_whistle"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:golden_sheet"
+        },
+        {
+            "item": "minecraft:copper_ingot"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:mechanical_pump"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:cogwheel"
+        },
+        {
+            "item": "create:fluitem_pipe"
+        }
+    ]
+}

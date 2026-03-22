@@ -1,0 +1,23 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:brass_funnel"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "chance": 0.5,
+            "item": "create:electron_tube"
+        },
+        {
+            "chance": 0.5,
+            "item": "create:brass_ingot"
+        },
+        {
+            "chance": 0.5,
+            "item": "minecraft:dried_kelp"
+        }
+    ]
+}

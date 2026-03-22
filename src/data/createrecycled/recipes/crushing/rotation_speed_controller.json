@@ -1,0 +1,17 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:rotation_speed_controller"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "item": "create:precision_mechanism"
+        },
+        {
+            "item": "create:brass_casing"
+        }
+    ]
+}

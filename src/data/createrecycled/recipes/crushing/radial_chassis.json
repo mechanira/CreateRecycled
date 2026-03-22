@@ -1,0 +1,18 @@
+{
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:radial_chassis"
+        }
+    ],
+    "processingTime": 350,
+    "results": [
+        {
+            "chance": 0.66,
+            "item": "create:andesite_alloy"
+        },
+        {
+            "item": "minecraft:oak_log"
+        }
+    ]
+}
